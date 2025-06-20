@@ -51,7 +51,7 @@ The **College Ecosystem** is a comprehensive, open-source platform designed to d
 #### Database Solutions
 - **MongoDB**: NoSQL database with Mongoose ODM for flexible data modeling
 - **PostgreSQL**: Relational database with Drizzle ORM for complex queries
-- **Upstash Redis**: In-memory data structure store for caching and sessions
+- **Redis**: In-memory data structure store for caching and sessions
 
 #### Development & Deployment
 - **Turbo**: High-performance monorepo build system
@@ -59,7 +59,6 @@ The **College Ecosystem** is a comprehensive, open-source platform designed to d
 - **GitHub Actions**: Automated CI/CD pipeline
 - **Vercel**: Cloud platform for frontend deployments
 - **ESLint & Prettier**: Code quality and formatting tools
-- **Jest**: JavaScript testing framework
 
 ## Installation & Setup Guide
 
