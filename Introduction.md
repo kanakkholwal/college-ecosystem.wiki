@@ -258,7 +258,7 @@ All dependencies are properly attributed and licensed for commercial use.
 
 ## Keywords & Tags
 
-**Primary Keywords**: college management system, educational platform, student information system, campus management software, academic portal, university management system
+**Primary Keywords**: college management system, educational platform, student information system, campus management software, academic portal, university management system, nith results, nith , nith result portal , nith college portal,nith vercel result, nith result vercel,result-nith-rg.vercel.app,
 
 **Technical Keywords**: #Next.js, #React, TypeScript, Express, MongoDB, PostgreSQL, Redis, monorepo, full-stack development, web application
 
