@@ -63,7 +63,7 @@ The **College Ecosystem** is a comprehensive, open-source platform designed to d
 ## Installation & Setup Guide
 
 ### Prerequisites
-- Node.js (v16 or higher)
+- Node.js (v20 or higher)
 - PNPM/NPM package manager
 - MongoDB instance
 - PostgreSQL database
